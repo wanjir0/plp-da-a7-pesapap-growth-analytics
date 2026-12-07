@@ -1,1 +1,7 @@
 
+*.db
+users.csv
+transactions.csv
+experiment.csv
+.ipynb_checkpoints/
+__pycache__/
